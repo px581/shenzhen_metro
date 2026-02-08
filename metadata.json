@@ -1,0 +1,5 @@
+{
+  "name": "深圳地铁通 (Shenzhen Metro Express)",
+  "description": "专为深圳上班族打造的地铁出行助手。集成票价查询、差旅报销管理及站内洗手间导航功能，解决报销难、找厕所急的痛点。",
+  "requestFramePermissions": []
+}
